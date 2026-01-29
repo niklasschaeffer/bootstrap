@@ -1,5 +1,5 @@
 /*!
- * Bootstrap v3.4.1-patched.1 (https://github.com/twbs/bootstrap#patched-version)
+ * Bootstrap v3.4.1-patched.2 (https://github.com/niklasschaeffer/bootstrap#patched-version)
  * Copyright 2011-2026 Twitter, Inc. (patched by Niklas Schaeffer)
  * Licensed under the MIT license
  */

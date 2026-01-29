@@ -1,7 +1,7 @@
 {
   "name": "bootstrap-xss-patched",
   "description": "The most popular front-end framework for developing responsive, mobile first projects on the web. This patched version includes XSS vulnerability fix for CVE-2024-6485.",
-  "version": "3.4.1-patched.1",
+  "version": "3.4.1-patched.2",
   "keywords": [
     "css",
     "less",
