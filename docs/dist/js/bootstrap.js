@@ -1,6 +1,6 @@
 /*!
  * Bootstrap v3.4.1 (https://getbootstrap.com/)
- * Copyright 2011-2019 Twitter, Inc.
+ * Copyright 2011-2026 Twitter, Inc.
  * Licensed under the MIT license
  */
 
@@ -211,7 +211,12 @@ if (typeof jQuery === 'undefined') {
 
     // push to event loop to allow forms to submit
     setTimeout($.proxy(function () {
-      $el[val](data[state] == null ? this.options[state] : data[state])
+      var text = data[state] == null ? this.options[state] : data[state]
+      // Sanitize the text to prevent XSS
+      if (typeof text === 'string') {
+        text = text.replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      }
+      $el[val](text)
 
       if (state == 'loadingText') {
         this.isLoading = true

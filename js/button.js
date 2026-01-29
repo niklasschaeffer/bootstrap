@@ -37,7 +37,12 @@
 
     // push to event loop to allow forms to submit
     setTimeout($.proxy(function () {
-      $el[val](data[state] == null ? this.options[state] : data[state])
+      var text = data[state] == null ? this.options[state] : data[state]
+      // Sanitize the text to prevent XSS
+      if (typeof text === 'string') {
+        text = text.replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      }
+      $el[val](text)
 
       if (state == 'loadingText') {
         this.isLoading = true

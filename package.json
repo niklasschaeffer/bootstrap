@@ -1,7 +1,7 @@
 {
-  "name": "bootstrap",
-  "description": "The most popular front-end framework for developing responsive, mobile first projects on the web.",
-  "version": "3.4.1",
+  "name": "bootstrap-xss-patched",
+  "description": "The most popular front-end framework for developing responsive, mobile first projects on the web. This patched version includes XSS vulnerability fix for CVE-2024-6485.",
+  "version": "3.4.1-patched.1",
   "keywords": [
     "css",
     "less",
@@ -11,8 +11,8 @@
     "framework",
     "web"
   ],
-  "homepage": "https://getbootstrap.com/",
-  "author": "Twitter, Inc.",
+  "homepage": "https://github.com/niklasschaeffer/bootstrap#patched-version",
+  "author": "Twitter, Inc. (patched by Niklas Schaeffer)",
   "scripts": {
     "sri": "node grunt/generate-sri.js",
     "release": "grunt prep-release && npm run sri && npm run release-zip",
@@ -25,10 +25,10 @@
   "main": "./dist/js/npm",
   "repository": {
     "type": "git",
-    "url": "https://github.com/twbs/bootstrap.git"
+    "url": "https://github.com/niklasschaeffer/bootstrap.git"
   },
   "bugs": {
-    "url": "https://github.com/twbs/bootstrap/issues"
+    "url": "https://github.com/niklasschaeffer/bootstrap/issues"
   },
   "license": "MIT",
   "dependencies": {},
